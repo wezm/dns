@@ -5,8 +5,8 @@
 
 -- A records
 a(_a, "45.76.112.252")
-a("tv", "34.120.54.55")
-aaaa("tv", "2600:1901:0:6d85::")
+-- a("tv", "34.120.54.55")
+-- aaaa("tv", "2600:1901:0:6d85::")
 
 -- CNAME records
 cname("bigd", "hardforze.binarytrance.com")
