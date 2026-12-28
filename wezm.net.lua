@@ -5,6 +5,7 @@
 
 -- A records
 a(_a, "45.76.112.252")
+a("forge", "100.110.105.113", 600)
 -- a("tv", "34.120.54.55")
 -- aaaa("tv", "2600:1901:0:6d85::")
 
@@ -15,7 +16,6 @@ cname("doc", "hardforze.binarytrance.com")
 cname("f6a360bece1693ece78823de691c3f96", "verify.bing.com")
 cname("feedlynx", "hardforze.binarytrance.com")
 cname("files", "hardforze.binarytrance.com")
-cname("forge", "hardforze.binarytrance.com")
 cname("git", "hardforze.binarytrance.com")
 cname("home", "hardforze.binarytrance.com")
 cname("html", "hardforze.binarytrance.com")
